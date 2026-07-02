@@ -1,0 +1,17 @@
+{
+  "name": "cds-bug-15",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@sap/cds": "^10"
+  },
+  "devDependencies": {
+    "@cap-js/cds-test": "^1.0.1",
+    "@cap-js/sqlite": "^3"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "test": "npx mocha --timeout 15000 test/mocha/**/*.js"
+  },
+  "private": true
+}
